@@ -1,13 +1,12 @@
 <h1><img src="icon.png" width="40" alt=""> Lineage+</h1>
 
-A companion app for Rogue Lineage on Roblox. It watches the game window and adds what the game doesn't show you, and it can play the boring parts for you.
+A companion app for Rogue Lineage. It reads the game window and runs advanced built-in macros to automate tasks.
 
-- **Cooldown overlays**: your hotbar slots shade over while a move cools down, including snaps and shared cooldowns like potions.
-- **Spell ranges**: the mana window each spell can be cast in is marked on your mana bar.
+- **Cooldown overlays**: your hotbar slots are shaded during ability cooldowns.
+- **Spell ranges**: the mana range each spell can be cast in is marked on your mana bar dynamically.
 - **Macros**: chains of tool swaps, clicks and key presses on one hotkey.
-- **Bots**: farm days in the force field (with a chair, so you don't get pushed) or brew potions, across several Roblox accounts at once. New days can be posted to a Discord webhook.
-- **Health sharing**: see your friends' health over the game when you're in the same server. Compatible with [Rogue Toolbox](https://github.com/blueboxyz/Rogue-Toolbox) users.
-- **Automatic updates**: new versions install themselves when you say so.
+- **Bots**: farm days in the force field, brew potions, etc, across several Roblox accounts at once.
+- **Health sharing**: see your friends' health when you're in the same server. Compatible with [Rogue Toolbox](https://github.com/blueboxyz/Rogue-Toolbox) users.
 
 ## Download
 
