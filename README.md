@@ -1,4 +1,4 @@
-<h1><img src="icon.png" width="40" alt=""> Lineage+</h1>
+<h1><img src="icon.png" width="40" align="absmiddle" alt=""> Lineage+</h1>
 
 A companion app for Rogue Lineage. It reads the game window and runs advanced built-in macros to automate tasks.
 
