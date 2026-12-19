@@ -6,7 +6,7 @@ A companion app for Rogue Lineage. It scans the game window (externally) and run
 - **Spell ranges**: the mana range each spell can be cast in is marked on your mana bar dynamically.
 - **Macros**: chains of tool swaps, clicks and key presses on a hotkey. Much more data than AHK.
 - **Bots**: farm days in force field, brew potions, etc, across several Roblox accounts at once.
-- **Health sharing**: see your friends' health when you're in the same server. Compatible with [Rogue Toolbox](https://github.com/blueboxyz/Rogue-Toolbox) users.
+- **Health sharing**: see your friend's health when you're in the same server. Compatible with [Rogue Toolbox](https://github.com/blueboxyz/Rogue-Toolbox) users.
 
 ## Download
 
